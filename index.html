@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <title>Halaman Login</title>
+</head>
+<body>
+    <div class="container" id="container">
+
+        <div class="form-container sign-up-container">
+            <form action="#">
+                <h1>Buat Akun</h1>
+                <span>Silahkan Isi</span>
+                <input type="text" placeholder="Nama Lengkap" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="button">Daftar</button>
+            </form>
+        </div>
+
+        <div class="form-container sign-in-container">
+            <form action="#">
+                <h1>Masuk</h1>
+                <span>Gunakan akun yang sudah ada</span>
+                <input type="email" placeholder="Email" required> 
+                <input type="password" placeholder="Password" required> 
+                <a href="#">Lupa Password kamu?</a>
+                <button type="button">Masuk</button>
+            </form>
+        </div>
+
+        <div class="overlay-container">
+            <div class="overlay">
+                <div class="overlay-panel overlay-left">
+                    <h1>Selamat Datang Kembali</h1>
+                    <p>Sudah Punya Akun?</p>
+                    <button class="ghost" id="signIn">Masuk</button>
+                </div>
+
+                <div class="overlay-panel overlay-right">
+                    <h1>Halo,Teman!</h1>
+                    <p>Daftarkan Identitas Anda Disini</p>
+                    <button class="ghost" id="signUp">Daftar</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
